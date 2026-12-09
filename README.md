@@ -17,8 +17,8 @@
 
 | Field | Details |
 |---|---|
-| Student Name | Samiul Islam |
-| Student ID | IT24011 |
+| Student Name | Imran Hossen |
+| Student ID | IT24063 |
 
 ---
 
